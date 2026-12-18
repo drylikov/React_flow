@@ -26,6 +26,7 @@ In the project directory, you can run:
 Runs the app in development mode using Vite.
 Open [http://localhost:5173](http://localhost:5173) (or the port shown in the terminal) to view it in the browser.
 
+
 The page will reload if you make edits.
 You will also see any lint errors in the console.
 
