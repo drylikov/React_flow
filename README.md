@@ -70,7 +70,6 @@
 
 
 
-
 # React Flow
 
 This project is a React application built with Vite, demonstrating a Coverflow component. It uses the CSS scroll-driven animation effect to create a visually appealing coverflow effect for displaying album covers. It supports prefetching images using Fetch Priority.
