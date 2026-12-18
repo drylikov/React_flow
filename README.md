@@ -9,7 +9,7 @@ This project is a React application built with Vite, demonstrating a Coverflow c
 
 1.  Clone the repository:
     ```bash
-    git clone https://github.com/drylikov/react-flow.git
+    git clone https://github.com/drylikov/react_flow.git
     cd react-flow
     ```
 2.  Install dependencies:
