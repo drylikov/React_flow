@@ -1,5 +1,11 @@
 # React Flow.
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![React](https://img.shields.io/github/package-json/dependency-version/drylikov/React_flow/react)](package.json)
+[![Vite](https://img.shields.io/github/package-json/dependency-version/drylikov/React_flow/dev/vite)](package.json)
+[![CSS Scroll-Driven Animations](https://img.shields.io/badge/CSS-Scroll--Driven_Animations-157EFB?logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_scroll-driven_animations)
+
+
 This project is a React application built with Vite, demonstrating a Coverflow component. It uses the CSS scroll-driven animation effect to create a visually appealing coverflow effect for displaying album covers. It supports prefetching images using Fetch Priority.
 
 ![](https://res.cloudinary.com/ddxwdqwkr/image/upload/v1743977334/addy/Screenshot_2025-04-06_at_3.07.07_PM.webp)
@@ -110,4 +116,4 @@ The CSS scroll-driven animation effect is based on the original demo by Bramus V
 
 ## License
 
-This project is licensed under the terms of the [MIT License](LICENSE.md).
+[MIT](./LICENSE) © [Denis Rylikov](https://github.com/drylikov)
