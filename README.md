@@ -1,8 +1,6 @@
 # React Flow
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![React](https://img.shields.io/github/package-json/dependency-version/drylikov/React_flow/react)](package.json)
-[![Vite](https://img.shields.io/github/package-json/dependency-version/drylikov/React_flow/dev/vite)](package.json)
 [![CSS Scroll-Driven Animations](https://img.shields.io/badge/CSS-Scroll--Driven_Animations-157EFB?logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_scroll-driven_animations)
 
 
