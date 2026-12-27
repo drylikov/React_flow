@@ -1,4 +1,4 @@
-# React Flow.
+# React Flow
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![React](https://img.shields.io/github/package-json/dependency-version/drylikov/React_flow/react)](package.json)
