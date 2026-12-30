@@ -1,4 +1,4 @@
-# React Flow
+# React flow
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![CSS Scroll-Driven Animations](https://img.shields.io/badge/CSS-Scroll--Driven_Animations-157EFB?logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_scroll-driven_animations)
