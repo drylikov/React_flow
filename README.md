@@ -2,6 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![CSS Scroll-Driven Animations](https://img.shields.io/badge/CSS-Scroll--Driven_Animations-157EFB?logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_scroll-driven_animations)
+<a href="https://github.com/drylikov/NextGram/actions/workflows/ci.yml"><img src="https://github.com/drylikov/NextGram/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
 
 
 This project is a React application built with Vite, demonstrating a Coverflow component. It uses the CSS scroll-driven animation effect to create a visually appealing coverflow effect for displaying album covers. It supports prefetching images using Fetch Priority.
